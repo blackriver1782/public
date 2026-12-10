@@ -309,3 +309,25 @@
 {"date": "2026-12-09", "id": "AIB-2289", "exam": "AIB", "summary": "「最小限のガバナンス」が無統制ではなく、必要な統制要素を着手時から整えたうえで対象範囲を絞ることを意味する点を選択肢1の解説とヒントに補足した。"}
 {"date": "2026-12-09", "id": "MLA-2096", "exam": "MLA", "summary": "選択肢1解説にFactorization Machinesの直感的な仕組み説明と、組み込みアルゴリズムの位置づけに関する補足を既存文に自然な形で追加した。"}
 {"date": "2026-12-09", "id": "DVA-2573", "exam": "DVA", "summary": "選択肢1の解説とヒントに、要件を満たす最低保持期間（8日）の計算式と、それでも最大値14日を選ぶ実務的理由を補足した。"}
+{"date": "2026-12-10", "id": "CLF-2467", "exam": "CLF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2080", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2104", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2105", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2106", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2109", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2111", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2113", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2117", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2119", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2352", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2354", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIF-2431", "exam": "AIF", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "DVA-2539", "exam": "DVA", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "DVA-2706", "exam": "DVA", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "DVA-2754", "exam": "DVA", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "DVA-2755", "exam": "DVA", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "SCS-2379", "exam": "SCS", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "SCS-2387", "exam": "SCS", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIP-2163", "exam": "AIP", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIP-2164", "exam": "AIP", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
+{"date": "2026-12-10", "id": "AIP-2165", "exam": "AIP", "summary": "Amazon Q Developer の IDE プラグインが2027年4月30日にサポート終了予定で、後継の Kiro へ移行が案内されていることを、解説に補足しました。"}
